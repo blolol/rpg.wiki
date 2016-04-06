@@ -7,3 +7,9 @@
   * [Showing details about a character](Characters#showing-details-about-a-character)
   * [Renaming a character](Characters#renaming-a-character)
   * [Deleting a character](Characters#deleting-a-character)
+* **[Gameplay](Gameplay)**
+  * [Leveling](Gameplay#leveling)
+  * [Items](Gameplay#items)
+  * [Gear score](Gameplay#gear-score)
+  * [Battles](Gameplay#battles)
+  * [Blolol Premium bonus](Gameplay#blolol-premium-bonus)
