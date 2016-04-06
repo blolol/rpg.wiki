@@ -9,3 +9,25 @@ Blolol RPG shares these core concepts with Idle RPG, but it also differs in some
 Blolol RPG can be played on [the Blolol IRC server](https://blolol.com/chat) in the `#rpg` channel.
 
 You can use commands like `.rpg characters:info` in any channel with Wheaties, but he'll only announce RPG events (like leveling up, finding items, and battles) in `#rpg`. Of course, in the spirit of Idle RPG, you can create a character and never even join `#rpg`, leaving it to fend for itself!
+
+### In-game help
+
+You can see in-game help by typing:
+
+```
+.rpg help
+```
+
+This will list all available commands. You can get more detailed help on a specific command using:
+
+```
+.rpg help <command>
+```
+
+Where `<command>` is the name of a command, like `characters:create`. For example:
+
+```
+<Raws> .rpg help characters:create
+<Wheaties> Usage: characters:create <character name> <character class>
+<Wheaties> Create a new character named <character name> of class <character class>.
+```
