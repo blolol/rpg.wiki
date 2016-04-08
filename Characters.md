@@ -106,13 +106,23 @@ Where `<character name>` is the (case-insensitive) name of any character in the 
 
 ### Renaming a character
 
-You can rename your characters for a 10% XP penalty. To do so:
+You can rename your characters for a 100% XP penalty. To do so:
 
 ```
 .rpg characters:rename <old character name> <new character name>
 ```
 
-Where `<old character name>` is the name of any of your characters, and `<new character name>` is the character's new name. The character will suffer a 10% XP penalty, which means that they will require 10% more XP to reach the next level.
+Where `<old character name>` is the name of any of your characters, and `<new character name>` is the character's new name. The character will suffer a 100% XP penalty, which means that they will require 100% more XP to reach the next level.
+
+### Reclassing a character
+
+You can change your character's class for a 100% XP penalty. To do so:
+
+```
+.rpg characters:reclass <character name> <new character class>
+```
+
+Where `<character name>` is the name of any of your characters, and `<new character class>` is the character's new class. The character will suffer a 100% XP penalty, which means that they will require 100% more XP to reach the next level.
 
 ### Deleting a character
 
