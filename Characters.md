@@ -114,7 +114,7 @@ You can rename your characters for a 100% XP penalty. To do so:
 
 Where `<old character name>` is the name of any of your characters, and `<new character name>` is the character's new name. The character will suffer a 100% XP penalty, which means that they will require 100% more XP to reach the next level.
 
-### Reclassing a character
+### Changing a character's class
 
 You can change your character's class for a 100% XP penalty. To do so:
 
