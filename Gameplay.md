@@ -53,3 +53,5 @@ Sometimes, the winner may steal an item from the loser! However, the winner may 
 If you're a Blolol Premium subscriber, your characters automatically receive a **Premium Subscriber's Ring** which grants you an extra 1 XP per minute in addition to the base 4 XP per minute, for a total of 5 XP per minute, or a 25% bonus over non-Premium players.
 
 However, this ring is level 1 and cannot be dropped, so it doesn't contribute much to your gear score. Non-Premium players, on the other hand, are able to find higher-level rings.
+
+Premium subscribers' names are also adorned with an honorary fleur-de-lis! ⚜
