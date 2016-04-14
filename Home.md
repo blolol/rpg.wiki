@@ -31,3 +31,7 @@ Where `<command>` is the name of a command, like `characters:create`. For exampl
 <Wheaties> Usage: characters:create <character name> <character class>
 <Wheaties> Create a new character named <character name> of class <character class>.
 ```
+
+### Changelog
+
+Keep an eye on the [Changelog](Changelog) for the latest changes. You can also view [the full list of Git commits](https://github.com/blolol/rpg/commits) for all the gory details.
