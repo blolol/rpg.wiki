@@ -1,1 +1,1 @@
-[Overview](Home) | [Characters](Characters) | [Gameplay](Gameplay)
+[Overview](Home) | [Characters](Characters) | [Gameplay](Gameplay) | [Changelog](Changelog)
