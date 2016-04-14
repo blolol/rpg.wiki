@@ -14,3 +14,4 @@
   * [Gear score](Gameplay#gear-score)
   * [Battles](Gameplay#battles)
   * [Blolol Premium bonus](Gameplay#blolol-premium-bonus)
+* **[Changelog](Changelog)**
